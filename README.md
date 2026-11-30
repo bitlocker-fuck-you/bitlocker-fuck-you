@@ -1,4 +1,4 @@
-# Hello, I'm Bitlocker 👋
+# Hello 👋
 
 *An explorer, a creator, and someone who refuses to let ideas remain just ideas.*
 
