@@ -1,4 +1,4 @@
-*An explorer, a creator, and someone who refuses to let ideas remain just ideas.*
+**An explorer, a creator, and someone who refuses to let ideas remain just ideas.**
 
 一个喜欢探索、创造，也不甘于让想法停留在脑海里的人。
 
