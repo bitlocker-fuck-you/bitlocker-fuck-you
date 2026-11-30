@@ -17,26 +17,3 @@
 Passionate about Android, root customization, and exploring technology. I enjoy breaking down complex problems and turning ideas into practical, useful tools.
 
 I'm not trying to create something extraordinary. I simply want to take every idea seriously and turn every attempt into something worth leaving behind.
-
-## Projects
-
-### [TargetedHide Manager](https://github.com/bitlocker-fuck-you/TargetedHideManager)
-
-An Android GUI manager for TargetedHide.
-
-- Unified blacklist and whitelist management
-- Default rules and application-specific configurations
-- Rule preview and conflict detection
-- Backup, restore, and configuration synchronization
-
-## A Little Note
-
-I write code not only to create useful tools, but also to leave something of myself in this world.
-
-May these lines of code remind me that I was here, that I explored, that I cared, and that I created.
-
-**Not everything needs to last forever. Something just needs to have existed.**
-
----
-
-*Thanks for stopping by.*
